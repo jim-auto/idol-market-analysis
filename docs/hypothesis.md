@@ -81,3 +81,4 @@ These are indirect signals. See `methodology.md` for why pageviews ≠ spending.
 | ---------- | --------------------------------------------------------------------- |
 | 2026-04-17 | Initial draft. Awaiting results from notebooks.                       |
 | 2026-04-17 | First real-data run; H1, H2, H3 all directionally supported (above).  |
+| 2026-04-17 | Added agency + 2018-2024 monthly PV layer. New findings: STARTO share of male PV dropped from 65% (2020 peak) to 49% (2024). Male market HHI fell from 0.46 to 0.30 in 4 years — the male-vs-female Gini gap is primarily explained by STARTO's dominance (68 % of male Gini is between-agency; only 58 % for female). |
