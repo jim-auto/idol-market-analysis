@@ -1,0 +1,17 @@
+title: Idol Gender Economics
+description: 日本のアイドル市場における男女差の定量分析（Wikipedia + Wikimedia Pageviews）
+theme: jekyll-theme-cayman
+markdown: kramdown
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: true
+include:
+  - notebooks
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "default"
